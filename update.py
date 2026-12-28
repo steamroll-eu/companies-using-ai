@@ -51,6 +51,10 @@ The newest version is always at https://steamroll.eu/data/companies-using-ai.csv
 
 The same table is on [GitHub](https://github.com/steamroll-eu/companies-using-ai) and [Hugging Face](https://huggingface.co/datasets/steamroll-eu/companies-using-ai). Both are updated every day.
 
+## Ask it from your AI assistant
+
+Connect Claude, ChatGPT or another assistant to `https://steamroll.eu/mcp` and ask which companies use AI, for what and what came of it. It is an MCP server, free, without an account, and it only reads. How to add it: [Ask steamroll from your AI](https://steamroll.eu/ai-connector).
+
 | Column | What it says |
 |---|---|
 | `company`, `industry`, `country` | Who uses the AI, and where it is used |

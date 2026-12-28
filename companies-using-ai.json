@@ -1,0 +1,1182 @@
+{
+  "name": "Companies using AI",
+  "about": "Companies steamroll has written about: what the AI does there, what came of it and who says so. Chosen by editors, so not a sample of all companies.",
+  "source": "https://steamroll.eu/ai-statistics",
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "credit": "steamroll, https://steamroll.eu",
+  "updated": "2026-12-28T07:19:00Z",
+  "totals": {
+    "companies": 49,
+    "in_use": 35,
+    "test": 10,
+    "stopped": 4,
+    "result_from_outside_source": 3
+  },
+  "companies": [
+    {
+      "company": "Bank Hapoalim",
+      "industry": "Bank",
+      "country": "Israel",
+      "sells": [
+        "B2C services",
+        "B2B services"
+      ],
+      "departments": [
+        "HR & recruiting",
+        "Customer care"
+      ],
+      "status": "In use",
+      "what_ai_does": "An AI assistant takes customers’ calls. AI tools also help with other banking work.",
+      "result": "About 1,450 fewer jobs by the end of 2028, by voluntary exit. AI is one of several reasons.",
+      "result_said_by": "the company",
+      "tool": "Danit, the bank’s AI assistant",
+      "news_date": "2026-12-25",
+      "story": "https://steamroll.eu/news/bank-hapoalim-one-in-six-jobs-ai",
+      "sources": [
+        "https://en.globes.co.il/en/article-hapoalim-expands-retirement-plan-to-1450-employees-1001569054",
+        "https://en.globes.co.il/en/article-hapoalim-says-out-loud-what-everyone-knows-1001569072",
+        "https://www.calcalist.co.il/market/article/sy3ijlsz7e",
+        "https://www.calcalist.co.il/market/article/by11t8qcb7l",
+        "https://www.ice.co.il/finance/news/article/1142776",
+        "https://www.ynetnews.com/tech-and-digital/article/sy4jkusexg"
+      ]
+    },
+    {
+      "company": "Schaeffler",
+      "industry": "Car parts manufacturing",
+      "country": "Germany",
+      "sells": [
+        "B2B products"
+      ],
+      "departments": [
+        "Operations & logistics"
+      ],
+      "status": "Test",
+      "what_ai_does": "Humanoid robots on wheels move boxes in a running plant.",
+      "result": "No results yet. The goal is 16 hours of reliable work a day for three to six months.",
+      "result_said_by": "the AI supplier",
+      "tool": "HMND 01 robots by Humanoid",
+      "news_date": "2026-12-23",
+      "story": "https://steamroll.eu/news/schaeffler-humanoid-robots-16-hour-days",
+      "sources": [
+        "https://bworldonline.com/technology/2026/12/23/803111/europe-bets-on-factory-know-how-in-ai-robot-race-against-us-china/",
+        "https://thehumanoid.ai/humanoid-secures-landmark-deal-with-schaeffler-to-deploy-thousands-of-humanoid-robots/",
+        "https://www.techspot.com/news/115105-humanoid-factory-robots-about-start-16-hour-days.html",
+        "https://thehumanoid.ai/siemens-and-humanoid-bring-physical-ai-to-the-factory-floor-deploying-humanoids-in-industrial-operations-with-nvidia/",
+        "https://thehumanoid.ai/hmnd-01-alpha-wheeled/",
+        "https://www.ingenieur.de/3460-stellen-weg-jetzt-setzt-schaeffler-auf-humanoide-roboter-und-drohnen-172582cc-6a2c-499d-98b3-ba70cfa6bd31/"
+      ]
+    },
+    {
+      "company": "Crocs",
+      "industry": "Shoe brand",
+      "country": "United States",
+      "sells": [
+        "B2C products"
+      ],
+      "departments": [
+        "Sales & prospecting",
+        "Customer care"
+      ],
+      "status": "In use",
+      "what_ai_does": "An AI assistant recommends products, helps with sizes, tracks orders and handles returns.",
+      "result": "More than 60,000 conversations over one weekend. Larger baskets, no exact figure.",
+      "result_said_by": "the company and the AI supplier",
+      "tool": "Salesforce Agentforce",
+      "news_date": "2026-12-22",
+      "story": "https://steamroll.eu/news/crocs-ai-shopping-assistant-rivet",
+      "sources": [
+        "https://www.cnn.com/2026/12/22/business/ai-chatbot-gift-shopping",
+        "https://www.pymnts.com/news/artificial-intelligence/2026/crocs-puts-one-ai-agent-in-charge-of-sales-and-service/",
+        "https://www.salesforce.com/customer-stories/crocs/service-shopping-superagent/"
+      ]
+    },
+    {
+      "company": "Amazon",
+      "industry": "Online shop",
+      "country": "United States",
+      "sells": [
+        "B2C products"
+      ],
+      "departments": [
+        "Sales & prospecting",
+        "Marketing & content"
+      ],
+      "status": "In use",
+      "what_ai_does": "Its shopping assistant supplies product tips to another company’s AI assistant.",
+      "result": "No sales figures published. Payment stays with Amazon.",
+      "result_said_by": "the company",
+      "tool": "Alexa for Shopping, Instinct",
+      "news_date": "2026-12-21",
+      "story": "https://steamroll.eu/news/amazon-opens-store-outside-ai-agent",
+      "sources": [
+        "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+        "https://www.geekwire.com/2026/amazon-strikes-ai-shopping-deal-with-instinct-keeps-the-checkout/",
+        "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+        "https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/"
+      ]
+    },
+    {
+      "company": "Dedham House of Pizza",
+      "industry": "Restaurants",
+      "country": "United States",
+      "sells": [
+        "B2C services"
+      ],
+      "departments": [
+        "Customer care",
+        "Sales & prospecting"
+      ],
+      "status": "Stopped",
+      "what_ai_does": "An AI voice took phone orders and arranged deliveries.",
+      "result": "Ended after about six weeks. Sales were 39% lower than a year earlier, says the owner.",
+      "result_said_by": "the company",
+      "tool": "Not published",
+      "news_date": "2026-12-17",
+      "story": "https://steamroll.eu/news/dedham-house-of-pizza-drops-ai-phone-orders",
+      "sources": [
+        "https://www.boston.com/news/local-news/2026/12/17/turns-out-ai-and-pizza-dont-mix-at-this-dedham-shop/",
+        "https://www.newsbreak.com/wbz-newsradio-1030-400603682/5078690510432-dedham-pizzeria-ditches-ai-phone-order-system",
+        "https://wror.com/2026/12/21/dedham-pizzeria-drops-ai-phone-service-after-39-sales-decline-owner-says/"
+      ]
+    },
+    {
+      "company": "Another Star (citizenM)",
+      "industry": "Hotels",
+      "country": "Netherlands",
+      "sells": [
+        "B2C services"
+      ],
+      "departments": [
+        "Customer care",
+        "Finance & accounting"
+      ],
+      "status": "In use",
+      "what_ai_does": "AI cancels bookings on request, drafts replies to guests, contacts business clients who have gone quiet and checks invoices.",
+      "result": "No figures published.",
+      "result_said_by": "the company and the AI supplier",
+      "tool": "Google Gemini",
+      "news_date": "2026-12-17",
+      "story": "https://steamroll.eu/news/citizenm-ai-guest-emails-cancellations",
+      "sources": [
+        "https://www.morningstar.com/news/pr-newswire/20261217sf22146/another-star-collaborates-with-google-cloud-to-elevate-the-citizenm-guest-experience-with-agentic-ai",
+        "https://digitalinfrastructure.news/news/25408-citizenm-owner-deploys-gemini-ai-agents-to-free-hotel-staff-for-guests"
+      ]
+    },
+    {
+      "company": "n8n",
+      "industry": "Software",
+      "country": "Germany",
+      "sells": [
+        "B2B products"
+      ],
+      "departments": [
+        "Sales & prospecting"
+      ],
+      "status": "In use",
+      "what_ai_does": "AI answers sales enquiries, asks questions and books meetings.",
+      "result": "First reply in two to three minutes instead of two to three hours, the company says.",
+      "result_said_by": "the company",
+      "tool": "Own agent built in n8n",
+      "news_date": "2026-12-17",
+      "story": "https://steamroll.eu/news/n8n-ai-sales-assistant-inbound-leads",
+      "sources": [
+        "https://blog.n8n.io/how-we-built-an-ai-sdr-that-aligns-with-our-company-values/",
+        "https://aifounders.cz/en/n8ns-ai-sdr-built-e2-7m-of-pipeline-it-was-never-allowed-to-cold-email-anyone",
+        "https://handbook.n8n.io/case-studies/case-studies/sales/freddie-ai-inbound-sdr"
+      ]
+    },
+    {
+      "company": "CarMax",
+      "industry": "Used-car retail",
+      "country": "United States",
+      "sells": [
+        "B2C products"
+      ],
+      "departments": [
+        "Customer care",
+        "Finance & accounting"
+      ],
+      "status": "In use",
+      "what_ai_does": "Handles every incoming customer call and 60% of first calls about late payments, CarMax says.",
+      "result": "No call volumes or service quality figures published.",
+      "result_said_by": "the company",
+      "tool": "Sierra and Salient",
+      "news_date": "2026-12-17",
+      "story": "https://steamroll.eu/news/carmax-ai-inbound-customer-calls",
+      "sources": [
+        "https://aimmediahouse.com/retail/carmax-says-ai-handles-every-inbound-call-call-center-staff-is-down-to-900",
+        "https://www.sec.gov/Archives/edgar/data/0001170010/000117001026000114/q3fy27earningsrelease.htm",
+        "https://media.carmax.com/press-releases/news-release/2026/CarMax-Teams-with-Sierra-to-Enhance-Inbound-Sales-Call-Experience",
+        "https://www.fool.com/earnings/call-transcripts/2026/12/17/carmax-kmx-q3-2027-earnings-call-transcript/",
+        "https://www.fool.com/earnings/call-transcripts/2026/09/30/carmax-kmx-q2-2027-earnings-call-transcript/"
+      ]
+    },
+    {
+      "company": "Vattenfall",
+      "industry": "Energy",
+      "country": "Germany",
+      "sells": [
+        "B2C services",
+        "B2B services"
+      ],
+      "departments": [
+        "Customer care"
+      ],
+      "status": "Test",
+      "what_ai_does": "Answers contract and energy questions in a website chat and can record a meter reading.",
+      "result": "37,603 chats in about ten weeks, 45% of them outside service hours.",
+      "result_said_by": "the company",
+      "tool": "Supplier not disclosed",
+      "news_date": "2026-12-17",
+      "story": "https://steamroll.eu/news/vattenfall-ai-agent-customer-service",
+      "sources": [
+        "https://group.vattenfall.com/de/newsroom/pressemitteilungen/2026/ki-agenten-im-kundenservice-45-prozent-der-gesprache-auberhalb-der-servicezeiten"
+      ]
+    },
+    {
+      "company": "Warner Bros. Discovery",
+      "industry": "Media",
+      "country": "United States",
+      "sells": [
+        "B2B services",
+        "B2C services"
+      ],
+      "departments": [
+        "Finance & accounting"
+      ],
+      "status": "In use",
+      "what_ai_does": "Finds out why an invoice is stuck and drafts the fix. A person approves it.",
+      "result": "563 invoices handled since 31 July. Staff accepted 95% of its suggestions.",
+      "result_said_by": "the AI supplier",
+      "tool": "Custom agents on Amazon Bedrock AgentCore",
+      "news_date": "2026-12-17",
+      "story": "https://steamroll.eu/news/warner-bros-discovery-invoice-error-agents",
+      "sources": [
+        "https://aws.amazon.com/blogs/awsforsap/100-days-to-value-how-warner-bros-discovery-put-ai-agents-to-work-on-procurement-and-finance-errors-on-aws/",
+        "https://www.pymnts.com/news/artificial-intelligence/2026/warner-bros-discovery-hands-invoice-errors-seven-ai-agents/"
+      ]
+    },
+    {
+      "company": "Washmen",
+      "industry": "Laundry and dry cleaning",
+      "country": "United Arab Emirates",
+      "sells": [
+        "B2C services"
+      ],
+      "departments": [
+        "Customer care",
+        "Operations & logistics"
+      ],
+      "status": "In use",
+      "what_ai_does": "AI finds the value of a damaged item and drafts the offer. A person sends it.",
+      "result": "About six hours instead of two to three days, says the company.",
+      "result_said_by": "the company and the AI supplier",
+      "tool": "Asana AI Teammates",
+      "news_date": "2026-12-16",
+      "story": "https://steamroll.eu/news/washmen-ai-laundry-damage-claims",
+      "sources": [
+        "https://diginomica.com/washmen-scales-its-dubai-laundry-operation-without-adding-headcount-using-asana-ai-teammates",
+        "https://asana.com/case-study/washmen"
+      ]
+    },
+    {
+      "company": "Oberberg Kliniken",
+      "industry": "Private hospitals",
+      "country": "Germany",
+      "sells": [
+        "B2C services"
+      ],
+      "departments": [
+        "Finance & accounting"
+      ],
+      "status": "In use",
+      "what_ai_does": "AI reads patient records and suggests billing codes for private patients.",
+      "result": "Supplier reports around 60% less processing time per case. Method not published.",
+      "result_said_by": "the AI supplier",
+      "tool": "Doctario",
+      "news_date": "2026-12-16",
+      "story": "https://steamroll.eu/news/oberberg-kliniken-ai-private-patient-billing",
+      "sources": [
+        "https://doctario.de/presse/secure-billing-with-ai/",
+        "https://www.trendingtopics.eu/doctario-pre-seed-ki-abrechnung",
+        "https://tech.eu/2026/12/16/doctario-lands-eur915000-pre-seed-to-automate-private-hospital-billing/",
+        "https://oberbergkliniken.de/facts/gp-oberberg-kliniken"
+      ]
+    },
+    {
+      "company": "Foodora",
+      "industry": "Food delivery",
+      "country": "Czechia",
+      "sells": [
+        "B2C services"
+      ],
+      "departments": [
+        "Operations & logistics"
+      ],
+      "status": "Stopped",
+      "what_ai_does": "Robots steered by AI brought food and shopping to customers in two parts of Prague.",
+      "result": "Ended after a year. Almost 600 orders, too few to pay for the service, says the company.",
+      "result_said_by": "the company",
+      "tool": "Starship Technologies",
+      "news_date": "2026-12-15",
+      "story": "https://steamroll.eu/news/foodora-ends-delivery-robots-prague",
+      "sources": [
+        "https://www.e15.cz/byznys/technologie-a-media/najeli-tisice-kilometru-nikdo-je-neukradl-presto-roboti-od-foodory-po-roce-zmizi-z-prazskych-chodniku-1438147",
+        "https://cc.cz/jeste-v-kvetnu-si-je-pochvalovala-ted-je-z-chodniku-stahuje-foodora-konci-s-dorucovanim-pomoci-robotu/",
+        "https://forbes.cz/autonomni-roboti-foodora-konci-z-prazskych-ulic-po-roce-mizi/"
+      ]
+    },
+    {
+      "company": "Jabil",
+      "industry": "Contract manufacturing",
+      "country": "United States",
+      "sells": [
+        "B2B products"
+      ],
+      "departments": [
+        "Operations & logistics"
+      ],
+      "status": "In use",
+      "what_ai_does": "AI agents find parts that are running short and suggest substitutes.",
+      "result": "In a pilot, the weekly review fell from about five days to less than one, Jabil says.",
+      "result_said_by": "the company",
+      "tool": "Amazon Bedrock AgentCore",
+      "news_date": "2026-12-14",
+      "story": "https://steamroll.eu/news/jabil-ai-missing-parts-buyers",
+      "sources": [
+        "https://www.youtube.com/watch?v=6kNhk9kKOb8",
+        "https://aimmediahouse.com/manufacturing/jabils-ai-agents-cut-a-five-day-parts-hunt-to-hours",
+        "https://aws.amazon.com/solutions/case-studies/jabil-case-study/"
+      ]
+    },
+    {
+      "company": "Chipotle",
+      "industry": "Restaurants",
+      "country": "United States",
+      "sells": [
+        "B2C services"
+      ],
+      "departments": [
+        "Operations & logistics"
+      ],
+      "status": "In use",
+      "what_ai_does": "Forecasts demand and tells kitchen crews how much of each ingredient to prepare.",
+      "result": "Fewer complaints and refunds where crews used it a lot, Chipotle says. No numbers published.",
+      "result_said_by": "the company",
+      "tool": "Cook to Needs",
+      "news_date": "2026-12-14",
+      "story": "https://steamroll.eu/news/chipotle-ai-kitchen-prep-forecast",
+      "sources": [
+        "https://www.prnewswire.com/news-releases/chipotle-introduces-ai-powered-prep-technology-and-names-first-vp-of-ai-302966294.html",
+        "https://aimmediahouse.com/retail/chipotles-ai-now-tells-4200-kitchens-how-much-to-cook",
+        "https://www.fastcasual.com/articles/chipotles-ai-prep-tool-now-plans-every-hour-in-every-us-kitchens/"
+      ]
+    },
+    {
+      "company": "John Lewis",
+      "industry": "Department stores",
+      "country": "United Kingdom",
+      "sells": [
+        "B2C products"
+      ],
+      "departments": [
+        "Marketing & content",
+        "Sales & prospecting"
+      ],
+      "status": "Test",
+      "what_ai_does": "Suggests gifts in a chat that opens from its ChatGPT ads.",
+      "result": "No sales results or ad costs published.",
+      "result_said_by": "the company",
+      "tool": "ChatGPT ads by OpenAI",
+      "news_date": "2026-12-14",
+      "story": "https://steamroll.eu/news/john-lewis-chatgpt-ads-gift-adviser",
+      "sources": [
+        "https://www.johnlewispartnership.co.uk/media-centre/latest-news/2026/23991",
+        "https://www.retailgazette.co.uk/blog/2026/12/john-lewis-sponsored-agent-chatgpt/",
+        "https://openai.com/index/chatgpt-ads-expands-across-europe",
+        "https://help.openai.com/en/articles/20001524-sponsored-agents-in-chatgpt-ads"
+      ]
+    },
+    {
+      "company": "Skanska",
+      "industry": "Construction",
+      "country": "United States",
+      "sells": [
+        "B2B services"
+      ],
+      "departments": [
+        "Operations & logistics",
+        "Finance & accounting"
+      ],
+      "status": "In use",
+      "what_ai_does": "Machine learning drafts early budgets from past projects. Used by its US building teams.",
+      "result": "Individual examples only. No overall accuracy figure.",
+      "result_said_by": "the company",
+      "tool": "Skanska Metriks",
+      "news_date": "2026-12-10",
+      "story": "https://steamroll.eu/news/skanska-ai-early-building-budgets",
+      "sources": [
+        "https://www.constructionequipmentguide.com/skanska-reimagines-metriks-with-ai/72991",
+        "https://www.enr.com/articles/64522-skanskas-project-data-fuels-metriks-ai-benchmarking-tool",
+        "https://www.skanska.com/us/en/media/news--foresight/project-case-study/transforming-project-data-into-actionable-insights"
+      ]
+    },
+    {
+      "company": "Groupe BPCE",
+      "industry": "Banking",
+      "country": "France",
+      "sells": [
+        "B2B services",
+        "B2C services"
+      ],
+      "departments": [
+        "Sales & prospecting"
+      ],
+      "status": "In use",
+      "what_ai_does": "Summarises a business client’s finances and suggests what to ask in the meeting.",
+      "result": "7,000 relationship managers have run 35,000 analyses. Time saved is not disclosed.",
+      "result_said_by": "the company",
+      "tool": "Appui Pro",
+      "news_date": "2026-12-10",
+      "story": "https://steamroll.eu/news/bpce-ai-client-meeting-preparation",
+      "sources": [
+        "https://groupebpce.com/en/all-the-latest-news/adopt-ai-summit-groupe-bpce-rolls-out-its-artificial-intelligence-strategy",
+        "https://www.bankingnewsai.com/ai-agents-in-banking/announcements"
+      ]
+    },
+    {
+      "company": "Coca-Cola",
+      "industry": "Drinks",
+      "country": "United Kingdom",
+      "sells": [
+        "B2C products"
+      ],
+      "departments": [
+        "Marketing & content"
+      ],
+      "status": "In use",
+      "what_ai_does": "Makes its “Holidays Are Coming” Christmas ad with generative AI.",
+      "result": "First in System1’s 2026 Christmas ad test, on a tiebreak. No sales results published.",
+      "result_said_by": "an outside source",
+      "tool": "Not disclosed for 2026",
+      "news_date": "2026-12-09",
+      "story": "https://steamroll.eu/news/coca-cola-ai-christmas-ad-tops-uk-test",
+      "sources": [
+        "https://ppc.land/coca-colas-ai-made-ad-wins-system1s-christmas-ranking-on-a-tiebreak/",
+        "https://www.marketingdive.com/news/coca-cola-pivots-from-divisive-ai-generated-ads-for-holiday-campaign/875215/",
+        "https://www.coca-colacompany.com/media-center/coca-cola-2026-holiday-campaign",
+        "https://www.fastcompany.com/91647554/coca-cola-ditched-the-ai-for-its-new-holiday-ad",
+        "https://system1group.com/blog/ai-overtakes-handmade-in-the-2026-uk-christmas-ad-charts",
+        "https://system1group.com/blog/4-festive-themes-from-2025"
+      ]
+    },
+    {
+      "company": "Shell",
+      "industry": "Oil and gas",
+      "country": "United Kingdom",
+      "sells": [
+        "B2B products",
+        "B2C products"
+      ],
+      "departments": [
+        "Legal & compliance"
+      ],
+      "status": "In use",
+      "what_ai_does": "Drafts and reviews contracts for the in-house lawyers.",
+      "result": "An estimated six hours saved a week, by Shell’s own count.",
+      "result_said_by": "the company",
+      "tool": "Tools including Microsoft and Thomson Reuters",
+      "news_date": "2026-12-03",
+      "story": "https://steamroll.eu/news/shell-legal-team-ai-contract-work",
+      "sources": [
+        "https://www.globallegalpost.com/news/from-efficiency-gains-to-mountains-of-paperwork-ais-impact-on-in-house-legal-teams-1453491669",
+        "https://inhousecommunityeu.com/shell-targets-40-cut-in-legal-spending-through-ai-and-restructuring/"
+      ]
+    },
+    {
+      "company": "About You",
+      "industry": "Fashion retail",
+      "country": "Germany",
+      "sells": [
+        "B2C products"
+      ],
+      "departments": [
+        "Marketing & content"
+      ],
+      "status": "In use",
+      "what_ai_does": "AI turns one product photo into a full set with models and backgrounds.",
+      "result": "€8 per set instead of €60 to €80, says the company.",
+      "result_said_by": "the company",
+      "tool": "Scayle Studios",
+      "news_date": "2026-12-02",
+      "story": "https://steamroll.eu/news/about-you-ai-product-photos-replace-studio",
+      "sources": [
+        "https://table.media/ceo/best-practice/fotoproduktion-bei-about-you-acht-statt-80-euro-fuer-ein-foto-set-dank-ki",
+        "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/modehandel-about-you-macht-mit-ki-das-fotostudio-ueberfluessig/100240101.html",
+        "https://petapixel.com/2026/10/28/photo-studios-are-closing-as-the-fashion-industry-embraces-generative-ai/"
+      ]
+    },
+    {
+      "company": "MHP Hotel AG",
+      "industry": "Hotels",
+      "country": "Germany",
+      "sells": [
+        "B2C services"
+      ],
+      "departments": [
+        "Operations & logistics"
+      ],
+      "status": "In use",
+      "what_ai_does": "A scale and camera at the bin record which food is thrown away and how much.",
+      "result": "29% less avoidable food waste on average in three hotels, according to the supplier.",
+      "result_said_by": "the AI supplier",
+      "tool": "Kitro",
+      "news_date": "2026-12-01",
+      "story": "https://steamroll.eu/news/mhp-hotels-ai-food-waste-breakfast-buffet",
+      "sources": [
+        "https://www.hogapage.de/nachrichten/wirtschaft/hotellerie/mhp-hotels-reduzieren-lebensmittelverschwendung-um-29-prozent/",
+        "https://www.tageskarte.io/hotellerie/detail/mhp-und-kitro-gewinnen-hotel-innovation-award-2026.html",
+        "https://www.kitro.ch/case-studies/mhp",
+        "https://www.kitro.ch/",
+        "https://www.kitro.ch/pricing"
+      ]
+    },
+    {
+      "company": "DHL",
+      "industry": "Logistics",
+      "country": "United States",
+      "sells": [
+        "B2B services",
+        "B2C services"
+      ],
+      "departments": [
+        "HR & recruiting"
+      ],
+      "status": "Test",
+      "what_ai_does": "Holds the first job interview by phone and recommends who should advance.",
+      "result": "No pilot results published. Recruiters do not always agree with its picks.",
+      "result_said_by": "the company",
+      "tool": "Supplier not disclosed",
+      "news_date": "2026-12-01",
+      "story": "https://steamroll.eu/news/dhl-ai-first-interviews-warehouse-jobs",
+      "sources": [
+        "https://www.cio.com/article/4257527/dhl-the-challenge-of-managing-ai-for-600000-employees-in-160-countries.html",
+        "https://modelsatwork.news/article/dhl-ai-first-interviews-let-recruiters-see-warehouse-applicants-they-used-to-skip",
+        "https://www.cio.com/article/4255086/dhl-el-reto-de-gestionar-la-ia-para-600-000-empleados-en-160-paises.html",
+        "https://eur-lex.europa.eu/eli/reg/2026/1744/oj"
+      ]
+    },
+    {
+      "company": "BESTSECRET",
+      "industry": "Online fashion retail",
+      "country": "Switzerland",
+      "sells": [
+        "B2C products"
+      ],
+      "departments": [
+        "Operations & logistics"
+      ],
+      "status": "In use",
+      "what_ai_does": "Two-armed robots assess, fold and sort returned clothes.",
+      "result": "First stations are live and 25 are planned. No results published.",
+      "result_said_by": "the company and the AI supplier",
+      "tool": "Sereact Cortex, run by MS Direct",
+      "news_date": "2026-11-30",
+      "story": "https://steamroll.eu/news/bestsecret-ai-robots-fashion-returns",
+      "sources": [
+        "https://sereact.ai/posts/ms-direct-and-bestsecret-start-live-operations",
+        "https://www.leaderdigital.ch/news/ms-direct-plant-25-roboterstationen-fuer-moderetouren-17022.html"
+      ]
+    },
+    {
+      "company": "Henny",
+      "industry": "Construction",
+      "country": "Australia",
+      "sells": [
+        "B2B services",
+        "B2C services"
+      ],
+      "departments": [
+        "Operations & logistics",
+        "Legal & compliance"
+      ],
+      "status": "Test",
+      "what_ai_does": "AI compares project documents, drafts site diaries and flags conflicts on three projects.",
+      "result": "A 90-page check took 30 minutes instead of three hours, the supplier says.",
+      "result_said_by": "the AI supplier",
+      "tool": "Procore AI",
+      "news_date": "2026-11-26",
+      "story": "https://steamroll.eu/news/henny-ai-checks-building-documents",
+      "sources": [
+        "https://www.procore.com/en-au/blog/three-ways-procore-ai-is-saving-henny-time-on-and-off-site",
+        "https://www.procore.com/en-gb/casestudies/henny-ai"
+      ]
+    },
+    {
+      "company": "KPMG",
+      "industry": "Accounting",
+      "country": "United Kingdom",
+      "sells": [
+        "B2B services"
+      ],
+      "departments": [
+        "Finance & accounting"
+      ],
+      "status": "Test",
+      "what_ai_does": "AI agents ran a full audit in parallel with the normal one.",
+      "result": "KPMG says agents went deeper in several cases. No hours or error rate reported.",
+      "result_said_by": "the company",
+      "tool": "Own system, Project Exponential",
+      "news_date": "2026-11-18",
+      "story": "https://steamroll.eu/news/kpmg-ai-agents-parallel-audit",
+      "sources": [
+        "https://www.irishtimes.com/business/2026/11/18/ai-asked-better-questions-than-kpmg-accountants-in-pilot-audit-of-effectiveness/",
+        "https://www.internationalaccountingbulletin.com/news/kpmg-trials-ai-agents-to-audit-uk/",
+        "https://www.resultsense.com/news/2026-11-18-kpmg-ai-agents-ftse-250-audit-pilot",
+        "https://the-decoder.com/kpmgs-project-exponential-put-ai-agents-alongside-a-real-audit-team-and-found-the-bots-dug-deeper-on-individual-questions/"
+      ]
+    },
+    {
+      "company": "B&Q",
+      "industry": "DIY retail",
+      "country": "United Kingdom",
+      "sells": [
+        "B2C products"
+      ],
+      "departments": [
+        "HR & recruiting",
+        "Sales & prospecting"
+      ],
+      "status": "In use",
+      "what_ai_does": "Showroom staff practise sales conversations with an AI character.",
+      "result": "Award judges praised gains in performance and sales. No figures published.",
+      "result_said_by": "the AI supplier",
+      "tool": "Attensi RealTalk",
+      "news_date": "2026-11-17",
+      "story": "https://steamroll.eu/news/bq-ai-customer-sales-training",
+      "sources": [
+        "https://www.personneltoday.com/hr/personnel-today-awards-2026-excellence-in-ai-adoption/",
+        "https://attensi.com/customers/retail/bq-realtalk-ai-sales-coaching/",
+        "https://attensi.com/platform/insights-analytics/"
+      ]
+    },
+    {
+      "company": "Keystone Law",
+      "industry": "Law firm",
+      "country": "United Kingdom",
+      "sells": [
+        "B2B services",
+        "B2C services"
+      ],
+      "departments": [
+        "Legal & compliance"
+      ],
+      "status": "In use",
+      "what_ai_does": "AI asks clients where their money comes from and drafts a report for the lawyer.",
+      "result": "The firm reports positive feedback. No figures published.",
+      "result_said_by": "the company",
+      "tool": "Origin, developed with software company East Agile",
+      "news_date": "2026-11-06",
+      "story": "https://steamroll.eu/news/keystone-law-ai-source-of-funds",
+      "sources": [
+        "https://www.legalfutures.co.uk/latest-news/leading-law-firm-launches-its-own-source-of-funds-ai-tool",
+        "https://keystonelaw.com/news/keystone-law-launches-ai-powered-source-of-funds-tool/",
+        "https://legaltechnology.com/keystones-ai-funds-tool-were-solving-a-problem-using-tech-in-the-right-way/"
+      ]
+    },
+    {
+      "company": "Choice Hotels",
+      "industry": "Hotels",
+      "country": "United States",
+      "sells": [
+        "B2C services",
+        "B2B services"
+      ],
+      "departments": [
+        "Sales & prospecting",
+        "Operations & logistics"
+      ],
+      "status": "In use",
+      "what_ai_does": "AI fills in replies to group booking requests and suggests a price.",
+      "result": "Group revenue up 27% in the third quarter. AI’s share is not published.",
+      "result_said_by": "the company and the AI supplier",
+      "tool": "EasyBid",
+      "news_date": "2026-11-02",
+      "story": "https://steamroll.eu/news/choice-hotels-ai-group-booking-bids",
+      "sources": [
+        "https://www.pymnts.com/news/artificial-intelligence/2026/ai-gives-choice-hotels-a-27-lift-in-group-revenue/",
+        "https://www.hotelmanagement.net/tech/hm-location-choice-goes-all-ai",
+        "https://s201.q4cdn.com/538915302/files/content_files/Choice-Hotels-International-Inc-Q3-2026-Earnings-Call-Transcript-723141180Q326.pdf"
+      ]
+    },
+    {
+      "company": "Camino",
+      "industry": "Restaurants",
+      "country": "United Kingdom",
+      "sells": [
+        "B2C services"
+      ],
+      "departments": [
+        "Customer care",
+        "Sales & prospecting"
+      ],
+      "status": "Test",
+      "what_ai_does": "An AI voice answers calls that staff miss and makes table bookings.",
+      "result": "541 calls in four months, 159 about reservations, according to the supplier.",
+      "result_said_by": "the AI supplier",
+      "tool": "SevenRooms Voice AI",
+      "news_date": "2026-10-29",
+      "story": "https://steamroll.eu/news/camino-ai-answers-missed-restaurant-calls",
+      "sources": [
+        "https://sevenrooms.com/tools-resources/success-stories/camino-voice-ai/",
+        "https://camino.uk.com/",
+        "https://sevenrooms.com/platform/voiceai/"
+      ]
+    },
+    {
+      "company": "Amm Spedition",
+      "industry": "Freight and haulage",
+      "country": "Germany",
+      "sells": [
+        "B2B services"
+      ],
+      "departments": [
+        "Operations & logistics"
+      ],
+      "status": "In use",
+      "what_ai_does": "AI software plans local delivery rounds overnight.",
+      "result": "Mostly one night planner instead of three, the company says.",
+      "result_said_by": "the company and the AI supplier",
+      "tool": "pLG Tour Planning (proLogistik)",
+      "news_date": "2026-10-27",
+      "story": "https://steamroll.eu/news/amm-spedition-ai-delivery-route-planning",
+      "sources": [
+        "https://www.verkehrsrundschau.de/nachrichten/transport-logistik/ki-in-der-dispo-3911718",
+        "https://www.prologistik.com/en/95-autonomous-short-haul-dispatch-at-amm/"
+      ]
+    },
+    {
+      "company": "ORAFOL Fresnel Optics",
+      "industry": "Optics manufacturing",
+      "country": "Germany",
+      "sells": [
+        "B2B products"
+      ],
+      "departments": [
+        "Operations & logistics"
+      ],
+      "status": "In use",
+      "what_ai_does": "AI cameras look for scratches and other faults on plastic lenses.",
+      "result": "Inspection time cut in half, the supplier says. Error rates not published.",
+      "result_said_by": "the AI supplier",
+      "tool": "Zebra Aurora Vision Studio",
+      "news_date": "2026-10-26",
+      "story": "https://steamroll.eu/news/orafol-ai-lens-quality-inspection",
+      "sources": [
+        "https://itbrief.co.uk/story/orafol-automates-lens-checks-with-ai-vision-system",
+        "https://www.zebra.com/gb/en/resource-library/success-stories/orafol-fresnel-optics-automates-quality-inspection-of-complex-microstructured-lenses-with-zebra.html",
+        "https://cioinfluence.com/automation/orafol-fresnel-optics-cuts-inspection-times-in-half-with-zebra-technologies-ai-machine-vision-solution/"
+      ]
+    },
+    {
+      "company": "Swiss Medical Network",
+      "industry": "Private hospitals",
+      "country": "Switzerland",
+      "sells": [
+        "B2C services"
+      ],
+      "departments": [
+        "Operations & logistics"
+      ],
+      "status": "In use",
+      "what_ai_does": "AI drafts notes and letters from conversations between doctors and patients.",
+      "result": "43,967 documents in eight months. The group estimates 3,664 hours saved.",
+      "result_said_by": "the company",
+      "tool": "Heidi",
+      "news_date": "2026-10-23",
+      "story": "https://steamroll.eu/news/swiss-medical-network-ai-doctors-notes",
+      "sources": [
+        "https://www.cio.de/article/4220578/swiss-medical-network-schafft-mehr-zeit-fuer-patienten.html",
+        "https://www.swissmedical.net/en/news-events/20260617_smn_ai_heidi"
+      ]
+    },
+    {
+      "company": "Zufall",
+      "industry": "Freight forwarding",
+      "country": "Germany",
+      "sells": [
+        "B2B services"
+      ],
+      "departments": [
+        "Operations & logistics",
+        "Legal & compliance"
+      ],
+      "status": "In use",
+      "what_ai_does": "An AI agent checks hauliers for signs of fraud and gives a risk score.",
+      "result": "No results published. A manual check takes 82.6 minutes on average.",
+      "result_said_by": "the company",
+      "tool": "Copilot, own prompt",
+      "news_date": "2026-10-21",
+      "story": "https://steamroll.eu/news/zufall-ai-fake-carrier-check",
+      "sources": [
+        "https://ng.network/wp-content/uploads/NGnetwork-Stueckgutreport-2026.pdf",
+        "https://www.eurotransport.de/logistik/spedition-und-logistik/fuehrungskultur-entscheidet-mit-speditionen-bauen-ki-im-betrieb-aus/",
+        "https://ng.network/2026/10/26/stueckgutreport-2026-transformation-schreitet-voran/",
+        "https://www.zufall.de/unternehmen/"
+      ]
+    },
+    {
+      "company": "BDO USA",
+      "industry": "Accounting",
+      "country": "United States",
+      "sells": [
+        "B2B services"
+      ],
+      "departments": [
+        "Finance & accounting"
+      ],
+      "status": "In use",
+      "what_ai_does": "An AI assistant checks tax returns and drafts notes for the reviewer.",
+      "result": "BDO says it saves one to two hours per return. No error rate published.",
+      "result_said_by": "the company",
+      "tool": "Tara, built in-house with Microsoft Copilot",
+      "news_date": "2026-10-19",
+      "story": "https://steamroll.eu/news/bdo-ai-agent-tax-return-check",
+      "sources": [
+        "https://www.bdo.com/case-studies/built-in-two-days-saving-hours-on-every-return",
+        "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/03/how-do-you-scale-employee-built-ai-agents-across-the-business-lessons-from-bdo-usa"
+      ]
+    },
+    {
+      "company": "Mercedes-Benz",
+      "industry": "Car manufacturing",
+      "country": "Germany",
+      "sells": [
+        "B2C products",
+        "B2B products"
+      ],
+      "departments": [
+        "Operations & logistics",
+        "Customer care"
+      ],
+      "status": "In use",
+      "what_ai_does": "Office staff build their own AI workflows on a shared platform.",
+      "result": "More than 1,500 people joined the contest. No time or money saved reported.",
+      "result_said_by": "the company and the AI supplier",
+      "tool": "n8n",
+      "news_date": "2026-10-14",
+      "story": "https://steamroll.eu/news/mercedes-benz-staff-build-ai-workflows",
+      "sources": [
+        "https://group.mercedes-benz.com/technology/digitalisation/artificial-intelligence/ai-automation.html",
+        "https://www.youtube.com/watch?v=auj9ajsiI9s",
+        "https://www.cio.com/article/4206427/how-mercedes-benz-is-scaling-ai-powered-automation.html",
+        "https://ralabs.org/blog/n8n-in-the-loop-2026-enterprise-ai-agents/",
+        "https://blog.n8n.io/mercedes-benz-n8n/"
+      ]
+    },
+    {
+      "company": "McKinsey",
+      "industry": "Consulting",
+      "country": "North America",
+      "sells": [
+        "B2B services"
+      ],
+      "departments": [
+        "HR & recruiting"
+      ],
+      "status": "Test",
+      "what_ai_does": "An AI avatar plays a client in some job interviews.",
+      "result": "No results yet. It may be extended to other roles in 2027.",
+      "result_said_by": "the company",
+      "tool": "Not disclosed",
+      "news_date": "2026-10-14",
+      "story": "https://steamroll.eu/news/mckinsey-ai-client-job-interviews",
+      "sources": [
+        "https://www.infobae.com/estados-unidos/2026/10/14/para-entrar-a-mckinsey-ahora-hay-que-sobrevivir-a-una-discusion-con-una-ia-y-no-es-la-ia-la-que-decide/",
+        "https://magica.com/news/mckinsey-ai-client-avatar-job-interviews",
+        "https://dealroom.co/news/162798-mckinsey-is-piloting-ai-client-avatars-in-entry-level-interviews/"
+      ]
+    },
+    {
+      "company": "Fakenham Medical Practice",
+      "industry": "GP practice",
+      "country": "United Kingdom",
+      "sells": [
+        "B2C services"
+      ],
+      "departments": [
+        "Customer care"
+      ],
+      "status": "Stopped",
+      "what_ai_does": "An AI receptionist answered calls and noted why the patient was ringing.",
+      "result": "Trial ended after complaints from patients and staff. No call figures published.",
+      "result_said_by": "the company",
+      "tool": "EMMA by QuantumLoopAI",
+      "news_date": "2026-09-20",
+      "story": "https://steamroll.eu/news/fakenham-medical-practice-drops-ai-receptionist",
+      "sources": [
+        "https://www.fakenhamtimes.co.uk/news/26565762.fakenham-medical-practice-stop-using-emma-ai-system/",
+        "https://www.resultsense.com/news/2026-09-23-fakenham-gp-drops-emma-ai-receptionist/",
+        "https://rorycellanjones.substack.com/p/dear-ai-emma-youre-fired",
+        "https://healthwatchnorfolk.co.uk/reports/fakenham-medical-practice-feedback-report-may-2026/",
+        "https://www.bbc.com/news/articles/cq1mdy1evdrko"
+      ]
+    },
+    {
+      "company": "Gesobau",
+      "industry": "Housing company",
+      "country": "Germany",
+      "sells": [
+        "B2C services"
+      ],
+      "departments": [
+        "Customer care",
+        "Operations & logistics"
+      ],
+      "status": "In use",
+      "what_ai_does": "An AI voice answers the main number, logs repairs and settles routine requests.",
+      "result": "66% of qualified calls closed without staff, the supplier says. Some tenants hang up.",
+      "result_said_by": "the company and the AI supplier",
+      "tool": "Parloa",
+      "news_date": "2026-08-26",
+      "story": "https://steamroll.eu/news/gesobau-ai-phone-assistant-tenants-berlin",
+      "sources": [
+        "https://www.haufe.de/download/die-wohnungswirtschaft-ausgabe-52026-wohnungswirtschaft-683642.pdf",
+        "https://www.parloa.com/de/kunden/gesobau/",
+        "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+      ]
+    },
+    {
+      "company": "Stonewater",
+      "industry": "Housing association",
+      "country": "United Kingdom",
+      "sells": [
+        "B2C services"
+      ],
+      "departments": [
+        "Operations & logistics"
+      ],
+      "status": "Test",
+      "what_ai_does": "AI looks at photos of homes for damp, mould and cracks to help plan repairs.",
+      "result": "Moving from pilot into maintenance work. No results published.",
+      "result_said_by": "the company and the AI supplier",
+      "tool": "SPOTR",
+      "news_date": "2026-08-13",
+      "story": "https://steamroll.eu/news/stonewater-ai-photos-damp-mould",
+      "sources": [
+        "https://www.stonewater.org/news/latest-news/setting-new-standards-with-ai-pilot/",
+        "https://propertyindustryeye.com/affordable-housing-provider-using-ai-to-spot-damp-and-mould/"
+      ]
+    },
+    {
+      "company": "Hispanic Ventures",
+      "industry": "Painting contractor",
+      "country": "United States",
+      "sells": [
+        "B2B services"
+      ],
+      "departments": [
+        "Finance & accounting",
+        "Sales & prospecting"
+      ],
+      "status": "In use",
+      "what_ai_does": "AI measures surfaces from drawings. Copilot formats estimates for clients.",
+      "result": "Copilot formats a client report in minutes instead of an hour, the firm says. No figure for the measuring.",
+      "result_said_by": "the company",
+      "tool": "Measuring software not named, Microsoft Copilot",
+      "news_date": "2026-08-11",
+      "story": "https://steamroll.eu/news/hispanic-ventures-ai-measures-drawings-estimates",
+      "sources": [
+        "https://www.inquirer.com/business/small-business/artificial-intelligence-small-business-contractors-construction-20260811.html",
+        "https://www.hispanicventures.com/"
+      ]
+    },
+    {
+      "company": "Agate CPA",
+      "industry": "Accounting",
+      "country": "United States",
+      "sells": [
+        "B2B services"
+      ],
+      "departments": [
+        "Sales & prospecting"
+      ],
+      "status": "In use",
+      "what_ai_does": "A website enquiry form, built with AI tools, filters enquiries before a call.",
+      "result": "The firm says its conversion rate rose about 25%.",
+      "result_said_by": "the company",
+      "tool": "Lovable and Claude",
+      "news_date": "2026-08-01",
+      "story": "https://steamroll.eu/news/agate-cpa-ai-built-enquiry-form",
+      "sources": [
+        "https://www.journalofaccountancy.com/issues/2026/aug/real-life-ways-small-firms-use-ai/"
+      ]
+    },
+    {
+      "company": "Savage Precision Fabrication",
+      "industry": "Metal parts manufacturing",
+      "country": "United States",
+      "sells": [
+        "B2B products"
+      ],
+      "departments": [
+        "Sales & prospecting",
+        "Operations & logistics"
+      ],
+      "status": "In use",
+      "what_ai_does": "AI drafts quotes from past jobs, profit and production data.",
+      "result": "Quotes take minutes instead of hours, IBM says. Not independently checked.",
+      "result_said_by": "the AI supplier",
+      "tool": "IBM watsonx Orchestrate",
+      "news_date": "2026-07-15",
+      "story": "https://steamroll.eu/news/savage-precision-ai-draft-quotes",
+      "sources": [
+        "https://www.ibm.com/case-studies/savage-precision-fabrication"
+      ]
+    },
+    {
+      "company": "Garfield AI",
+      "industry": "Law firm",
+      "country": "United Kingdom",
+      "sells": [
+        "B2B services"
+      ],
+      "departments": [
+        "Legal & compliance",
+        "Finance & accounting"
+      ],
+      "status": "In use",
+      "what_ai_does": "AI prepares small debt claims, from the first letter to the trial file.",
+      "result": "One client won £7,000 at trial. Failure rate not published.",
+      "result_said_by": "the company",
+      "tool": "Own system",
+      "news_date": "2026-06-22",
+      "story": "https://steamroll.eu/news/garfield-ai-law-firm-court-win",
+      "sources": [
+        "https://www.legalfutures.co.uk/latest-news/first-court-case-win-for-ai-powered-law-firm",
+        "https://www.lawsociety.ie/gazette/top-stories/2026/june/first-litigation-win-for-ai-law-firm/",
+        "https://www.legalcheek.com/2026/06/ai-law-firm-wins-court-case-in-uk-first/",
+        "https://www.garfield.law/press/garfield-ai-wins-first-court-trial-with-regulated-ai-lawyer",
+        "https://www.gov.uk/make-court-claim-for-money/court-fees"
+      ]
+    },
+    {
+      "company": "Hotel Zugspitze",
+      "industry": "Hotels",
+      "country": "Germany",
+      "sells": [
+        "B2C services"
+      ],
+      "departments": [
+        "Operations & logistics",
+        "HR & recruiting"
+      ],
+      "status": "In use",
+      "what_ai_does": "Translations, kitchen stocktaking, small design projects and exam preparation for trainees.",
+      "result": "The hotel says it saves time. No figures published.",
+      "result_said_by": "the company",
+      "tool": "Not named",
+      "news_date": "2026-05-28",
+      "story": "https://steamroll.eu/news/hotel-zugspitze-ai-behind-the-scenes",
+      "sources": [
+        "https://www.hogapage.de/nachrichten/wirtschaft/hotellerie/hotel-zugspitze-integriert-ki-in-den-betrieb/",
+        "https://www.hogapage.de/nachrichten/wirtschaft/hotellerie/drei-k%C3%B6pfe-f%C3%BChren-seit-zehn-jahren-gemeinsam-das-hotel-zugspitze/"
+      ]
+    },
+    {
+      "company": "Pinsent Masons",
+      "industry": "Law firm",
+      "country": "United Kingdom",
+      "sells": [
+        "B2B services"
+      ],
+      "departments": [
+        "Legal & compliance"
+      ],
+      "status": "Test",
+      "what_ai_does": "A junior lawyer used the firm’s AI for legal research and court letters.",
+      "result": "The AI invented a legal quote. The judge publicly admonished the firm.",
+      "result_said_by": "an outside source",
+      "tool": "AI program on trial, name not given",
+      "news_date": "2026-05-22",
+      "story": "https://steamroll.eu/news/pinsent-masons-ai-false-rule-court",
+      "sources": [
+        "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2026/1199",
+        "https://www.cityam.com/top-city-law-firm-slammed-for-misleading-ai-letters-sent-to-court/"
+      ]
+    },
+    {
+      "company": "Starbucks",
+      "industry": "Restaurants",
+      "country": "North America",
+      "sells": [
+        "B2C services"
+      ],
+      "departments": [
+        "Operations & logistics"
+      ],
+      "status": "Stopped",
+      "what_ai_does": "A tablet camera counted milk and syrups in the cafes.",
+      "result": "Ended after nine months. Staff reported wrong counts. No error rate published.",
+      "result_said_by": "an outside source",
+      "tool": "NomadGo",
+      "news_date": "2026-05-21",
+      "story": "https://steamroll.eu/news/starbucks-stops-ai-stock-counting",
+      "sources": [
+        "https://thenextweb.com/news/starbucks-ai-inventory-retired-north-america",
+        "https://fortune.com/2026/05/28/starbucks-quietly-retired-ai-inventory-agent-barista-complaints-hallucinations/",
+        "https://thenextweb.com/news/starbucks-ai-inventory-tool-nomadgo-automated-counting-failure"
+      ]
+    },
+    {
+      "company": "Turner Construction",
+      "industry": "Construction",
+      "country": "United States",
+      "sells": [
+        "B2B services"
+      ],
+      "departments": [
+        "Operations & logistics",
+        "Legal & compliance"
+      ],
+      "status": "In use",
+      "what_ai_does": "Site teams ask safety questions by phone and upload photos to spot hazards.",
+      "result": "More than 25,000 uses since the pilot, the company says. No accident figures published.",
+      "result_said_by": "the company",
+      "tool": "SafeT Coach, built with OpenAI’s ChatGPT",
+      "news_date": "2026-05-04",
+      "story": "https://steamroll.eu/news/turner-construction-ai-site-safety-coach",
+      "sources": [
+        "https://www.turnerconstruction.com/insights/turner-provides-ai-powered-safety-tool-to-the-construction-industry",
+        "https://www.constructiondive.com/news/ai-safety-skanska-turner-balfour-beatty/819491/",
+        "https://www.turnerconstruction.com/uploads/SafeT-Coach-Terms-of-Use.pdf",
+        "https://www.turnerconstruction.com/pages/safet-coach"
+      ]
+    },
+    {
+      "company": "Radisson Hotel Group",
+      "industry": "Hotels",
+      "country": "Europe",
+      "sells": [
+        "B2C services"
+      ],
+      "departments": [
+        "Operations & logistics",
+        "Sales & prospecting"
+      ],
+      "status": "In use",
+      "what_ai_does": "Software reads guest lists for group bookings and moves them into the hotel’s systems.",
+      "result": "In use across Europe. The supplier claims 99.99% accuracy, method not given.",
+      "result_said_by": "the AI supplier",
+      "tool": "hivr.ai",
+      "news_date": "2026-04-30",
+      "story": "https://steamroll.eu/news/radisson-ai-group-booking-rooming-lists",
+      "sources": [
+        "https://itbrief.co.uk/story/hivr-ai-radisson-roll-out-group-booking-automation",
+        "https://www.hivr.ai/",
+        "https://meetings.skift.com/2026/05/05/rooming-lists-get-an-ai-makeover/"
+      ]
+    }
+  ]
+}

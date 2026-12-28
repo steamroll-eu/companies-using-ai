@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: Please name steamroll and link to https://steamroll.eu/ai-statistics.
+title: Companies using AI
+type: dataset
+authors:
+  - name: steamroll
+    website: https://steamroll.eu
+url: https://steamroll.eu/ai-statistics
+license: CC-BY-4.0

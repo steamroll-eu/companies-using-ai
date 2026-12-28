@@ -1,0 +1,20 @@
+name: Update the table
+on:
+  schedule:
+    # After the last story of the day.
+    - cron: "17 21 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 update.py
+      - run: |
+          git add -A
+          git diff --cached --quiet && exit 0
+          git -c user.name="steamroll" -c user.email="hello@steamroll.eu" commit -m "Newest companies from steamroll.eu"
+          git push

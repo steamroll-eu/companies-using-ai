@@ -18,3 +18,23 @@ jobs:
           git diff --cached --quiet && exit 0
           git -c user.name="steamroll" -c user.email="hello@steamroll.eu" commit -m "Newest companies from steamroll.eu"
           git push
+  huggingface:
+    needs: update
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      # Hugging Face trusts this workflow, so no key is stored here.
+      id-token: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - run: |
+          mkdir page
+          { cat .github/huggingface-header.md; echo; cat README.md; } > page/README.md
+          cp companies-using-ai.csv companies-using-ai.json page/
+      - run: pip install --quiet "huggingface_hub>=1.19.0"
+      - run: hf upload steamroll-eu/companies-using-ai page . --repo-type dataset --commit-message "Newest companies from steamroll.eu"
+        env:
+          HF_OIDC_RESOURCE: datasets/steamroll-eu/companies-using-ai

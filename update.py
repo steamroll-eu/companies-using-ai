@@ -49,6 +49,8 @@ Updated {data["updated"][:10]}.
 
 The newest version is always at https://steamroll.eu/data/companies-using-ai.csv and https://steamroll.eu/data/companies-using-ai.json.
 
+The same table is on [GitHub](https://github.com/steamroll-eu/companies-using-ai) and [Hugging Face](https://huggingface.co/datasets/steamroll-eu/companies-using-ai). Both are updated every day.
+
 | Column | What it says |
 |---|---|
 | `company`, `industry`, `country` | Who uses the AI, and where it is used |

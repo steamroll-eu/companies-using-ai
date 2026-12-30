@@ -4,15 +4,42 @@
   "source": "https://steamroll.eu/ai-statistics",
   "licence": "https://creativecommons.org/licenses/by/4.0/",
   "credit": "steamroll, https://steamroll.eu",
-  "updated": "2026-12-28T19:20:00Z",
+  "updated": "2026-12-29T15:19:00Z",
   "totals": {
-    "companies": 51,
+    "companies": 52,
     "in_use": 37,
     "test": 10,
-    "stopped": 4,
-    "result_from_outside_source": 3
+    "stopped": 5,
+    "result_from_outside_source": 4
   },
   "companies": [
+    {
+      "company": "Grammarly",
+      "industry": "Software",
+      "country": "United States",
+      "sells": [
+        "B2C services",
+        "B2B services"
+      ],
+      "departments": [
+        "Legal & compliance",
+        "Marketing & content"
+      ],
+      "status": "Stopped",
+      "what_ai_does": "Writing tips shown next to the names of known authors, journalists and professors",
+      "result": "Switched off after seven months. The owner agreed to pay $3 million to $3.5 million, a judge still has to approve it.",
+      "result_said_by": "an outside source",
+      "tool": "Expert Review in Grammarly, built on AI models from other companies",
+      "news_date": "2026-12-22",
+      "story": "https://steamroll.eu/news/grammarly-pays-writers-names-ai-advice",
+      "sources": [
+        "https://storage.courtlistener.com/recap/gov.uscourts.nysd.659486/gov.uscourts.nysd.659486.40.0.pdf",
+        "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+        "https://www.seattletimes.com/business/grammarly-and-authors-settle-lawsuit-over-ai-tool/",
+        "https://www.theverge.com/ai-artificial-intelligence/893270/grammarly-ai-expert-review-disabled",
+        "https://www.theguardian.com/books/2026/mar/13/grammarly-removes-ai-expert-review-feature-mimicking-writers-after-backlash"
+      ]
+    },
     {
       "company": "MetaReal",
       "industry": "AI translation",

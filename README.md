@@ -1,13 +1,13 @@
 # Companies using AI
 
-51 real companies, what AI does there, what came of it and who says so. Every row links to its sources. [steamroll](https://steamroll.eu), a daily news site about AI in business, collects them and adds new ones as they are published.
+52 real companies, what AI does there, what came of it and who says so. Every row links to its sources. [steamroll](https://steamroll.eu), a daily news site about AI in business, collects them and adds new ones as they are published.
 
-- 37 have AI in use, 10 are testing it and 4 have stopped.
-- Only 3 of 51 have a result from an outside source, such as a court or the press. For the rest, it comes from the company itself or from the supplier of the AI.
+- 37 have AI in use, 10 are testing it and 5 have stopped.
+- Only 4 of 52 have a result from an outside source, such as a court or the press. For the rest, it comes from the company itself or from the supplier of the AI.
 
 We choose stories that are worth reading, so these numbers describe our stories, not all companies. See them as charts, in six languages: [AI in business: the numbers](https://steamroll.eu/ai-statistics).
 
-Updated 2026-12-28.
+Updated 2026-12-29.
 
 ## Files
 
@@ -37,6 +37,7 @@ Connect Claude, ChatGPT or another assistant to `https://steamroll.eu/mcp` and a
 
 | Company | Country | Status | What AI does | Result so far |
 |---|---|---|---|---|
+| [Grammarly](https://steamroll.eu/news/grammarly-pays-writers-names-ai-advice) | United States | Stopped | Writing tips shown next to the names of known authors, journalists and professors | Switched off after seven months. The owner agreed to pay $3 million to $3.5 million, a judge still has to approve it. |
 | [MetaReal](https://steamroll.eu/news/metareal-bans-staff-work-ai-can-do) | Japan | In use | AI does all documents, data entry, forms and writing. People need a request to do them by hand. | None published yet. The company says the effect on its results is small for now. |
 | [HCA Healthcare](https://steamroll.eu/news/hca-ai-plans-nurses-shifts) | United States | In use | Software forecasts the number of patients and drafts the nurses’ shifts. HCA called it AI in July and denied it in December. | HCA says a schedule takes 2 to 3 hours instead of 8 to 15. In a union survey, 72% of nurses say their schedules have become less manageable. |
 | [Schaeffler](https://steamroll.eu/news/schaeffler-humanoid-robots-16-hour-days) | Germany | Test | Humanoid robots on wheels move boxes in a running plant. | No results yet. The goal is 16 hours of reliable work a day for three to six months. |
@@ -99,9 +100,9 @@ One company can be in several departments.
 | Sales & prospecting | 13 |
 | Customer care | 11 |
 | Finance & accounting | 9 |
+| Legal & compliance | 8 |
 | HR & recruiting | 7 |
-| Legal & compliance | 7 |
-| Marketing & content | 4 |
+| Marketing & content | 5 |
 
 ## Use it
 

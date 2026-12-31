@@ -4,15 +4,90 @@
   "source": "https://steamroll.eu/ai-statistics",
   "licence": "https://creativecommons.org/licenses/by/4.0/",
   "credit": "steamroll, https://steamroll.eu",
-  "updated": "2026-12-29T15:19:00Z",
+  "updated": "2026-12-30T19:20:00Z",
   "totals": {
-    "companies": 52,
-    "in_use": 37,
+    "companies": 55,
+    "in_use": 40,
     "test": 10,
     "stopped": 5,
     "result_from_outside_source": 4
   },
   "companies": [
+    {
+      "company": "Thorpe Farm",
+      "industry": "Farming",
+      "country": "Australia",
+      "sells": [
+        "B2B products"
+      ],
+      "departments": [
+        "Finance & accounting",
+        "Operations & logistics"
+      ],
+      "status": "In use",
+      "what_ai_does": "The farmer has AI check a power bill, list stock and show the day’s tasks on his own dashboard.",
+      "result": "A$16,000 saved on power bills, the farmer says. The period is not given.",
+      "result_said_by": "the company",
+      "tool": "Claude and a dashboard he built with AI",
+      "news_date": "2026-12-30",
+      "story": "https://steamroll.eu/news/farmer-asks-ai-high-power-bill",
+      "sources": [
+        "https://www.abc.net.au/news/2026-12-30/tasmanian-farmers-using-ai-to-save-money-time/107543648",
+        "https://www.aicd.com.au/innovative-technology/disruptive-innovation/sustainable-technology/how-agricultural-innovation-is-driving-resilience.html",
+        "https://auroraenergy.com.au/sites/default/files/2026-06/business_tariffs_brochure_June2026.pdf"
+      ]
+    },
+    {
+      "company": "FedEx",
+      "industry": "Parcel delivery",
+      "country": "United States",
+      "sells": [
+        "B2B services",
+        "B2C services"
+      ],
+      "departments": [
+        "Operations & logistics"
+      ],
+      "status": "In use",
+      "what_ai_does": "Robots with two arms work in the trailers of a large hub, and AI chooses a place for each package.",
+      "result": "Nearly 1 million packages since October, FedEx says. No figures on cost, time saved or mistakes.",
+      "result_said_by": "the company",
+      "tool": "Mech robots with Foresight AI by Dexterity",
+      "news_date": "2026-12-24",
+      "story": "https://steamroll.eu/news/fedex-robots-load-trailers-million-packages",
+      "sources": [
+        "https://www.supplychaindive.com/news/fedexs-peak-season-operations-receive-a-helping-hand-from-robots/885927/",
+        "https://onairtoday.com/article/santas-new-helpers-robots-ai-autonomous-trucks-1fkfcm",
+        "https://newsroom.fedex.com/newsroom/global-english/fedex-and-dexterity-expand-physical-ai-deployment-for-autonomous-trailer-loading-at-hagerstown-hub",
+        "https://finance.yahoo.com/technology/ai/articles/fedex-moves-closer-deploying-robots-142406818.html"
+      ]
+    },
+    {
+      "company": "Pita Bros",
+      "industry": "Restaurants",
+      "country": "Poland",
+      "sells": [
+        "B2C services"
+      ],
+      "departments": [
+        "Operations & logistics",
+        "HR & recruiting",
+        "Finance & accounting"
+      ],
+      "status": "In use",
+      "what_ai_does": "The co-owner uses AI to write the company’s own software for orders, shifts, pay and invoices.",
+      "result": "51 tools, the co-owner says. No cost or savings reported.",
+      "result_said_by": "the company",
+      "tool": "Own software written with AI",
+      "news_date": "2026-12-28",
+      "story": "https://steamroll.eu/news/pita-bros-ai-builds-restaurant-software",
+      "sources": [
+        "https://mycompanypolska.pl/artykul/pita-bros-ma-juz-15-lokali-beniamin-vafidis-z-pomoca-ai-chce-otwierac-kolejne-bez-powiekszania-centrali/21888",
+        "https://xyz.pl/11-lokali-i-plany-dalszej-ekspansji-pita-bros-chce-zbudowac-siec-greckiego-street-foodu/",
+        "https://luma.com/wispr-flow-warsaw",
+        "https://gopos.pl/case-study-pita-bros"
+      ]
+    },
     {
       "company": "Grammarly",
       "industry": "Software",

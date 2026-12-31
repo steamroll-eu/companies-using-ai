@@ -1,13 +1,13 @@
 # Companies using AI
 
-52 real companies, what AI does there, what came of it and who says so. Every row links to its sources. [steamroll](https://steamroll.eu), a daily news site about AI in business, collects them and adds new ones as they are published.
+55 real companies, what AI does there, what came of it and who says so. Every row links to its sources. [steamroll](https://steamroll.eu), a daily news site about AI in business, collects them and adds new ones as they are published.
 
-- 37 have AI in use, 10 are testing it and 5 have stopped.
-- Only 4 of 52 have a result from an outside source, such as a court or the press. For the rest, it comes from the company itself or from the supplier of the AI.
+- 40 have AI in use, 10 are testing it and 5 have stopped.
+- Only 4 of 55 have a result from an outside source, such as a court or the press. For the rest, it comes from the company itself or from the supplier of the AI.
 
 We choose stories that are worth reading, so these numbers describe our stories, not all companies. See them as charts, in six languages: [AI in business: the numbers](https://steamroll.eu/ai-statistics).
 
-Updated 2026-12-29.
+Updated 2026-12-30.
 
 ## Files
 
@@ -37,6 +37,9 @@ Connect Claude, ChatGPT or another assistant to `https://steamroll.eu/mcp` and a
 
 | Company | Country | Status | What AI does | Result so far |
 |---|---|---|---|---|
+| [Thorpe Farm](https://steamroll.eu/news/farmer-asks-ai-high-power-bill) | Australia | In use | The farmer has AI check a power bill, list stock and show the day’s tasks on his own dashboard. | A$16,000 saved on power bills, the farmer says. The period is not given. |
+| [FedEx](https://steamroll.eu/news/fedex-robots-load-trailers-million-packages) | United States | In use | Robots with two arms work in the trailers of a large hub, and AI chooses a place for each package. | Nearly 1 million packages since October, FedEx says. No figures on cost, time saved or mistakes. |
+| [Pita Bros](https://steamroll.eu/news/pita-bros-ai-builds-restaurant-software) | Poland | In use | The co-owner uses AI to write the company’s own software for orders, shifts, pay and invoices. | 51 tools, the co-owner says. No cost or savings reported. |
 | [Grammarly](https://steamroll.eu/news/grammarly-pays-writers-names-ai-advice) | United States | Stopped | Writing tips shown next to the names of known authors, journalists and professors | Switched off after seven months. The owner agreed to pay $3 million to $3.5 million, a judge still has to approve it. |
 | [MetaReal](https://steamroll.eu/news/metareal-bans-staff-work-ai-can-do) | Japan | In use | AI does all documents, data entry, forms and writing. People need a request to do them by hand. | None published yet. The company says the effect on its results is small for now. |
 | [HCA Healthcare](https://steamroll.eu/news/hca-ai-plans-nurses-shifts) | United States | In use | Software forecasts the number of patients and drafts the nurses’ shifts. HCA called it AI in July and denied it in December. | HCA says a schedule takes 2 to 3 hours instead of 8 to 15. In a union survey, 72% of nurses say their schedules have become less manageable. |
@@ -96,12 +99,12 @@ One company can be in several departments.
 
 | Department | Companies |
 |---|---|
-| Operations & logistics | 24 |
+| Operations & logistics | 27 |
 | Sales & prospecting | 13 |
 | Customer care | 11 |
-| Finance & accounting | 9 |
+| Finance & accounting | 11 |
+| HR & recruiting | 8 |
 | Legal & compliance | 8 |
-| HR & recruiting | 7 |
 | Marketing & content | 5 |
 
 ## Use it

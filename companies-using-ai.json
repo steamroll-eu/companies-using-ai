@@ -4,15 +4,100 @@
   "source": "https://steamroll.eu/ai-statistics",
   "licence": "https://creativecommons.org/licenses/by/4.0/",
   "credit": "steamroll, https://steamroll.eu",
-  "updated": "2026-12-30T19:20:00Z",
+  "updated": "2026-12-31T19:19:00Z",
   "totals": {
-    "companies": 55,
-    "in_use": 40,
+    "companies": 58,
+    "in_use": 43,
     "test": 10,
     "stopped": 5,
     "result_from_outside_source": 4
   },
   "companies": [
+    {
+      "company": "Parcel Air",
+      "industry": "Travel boxes for children",
+      "country": "USA",
+      "sells": [
+        "B2C products"
+      ],
+      "departments": [
+        "Operations & logistics",
+        "Finance & accounting",
+        "Marketing & content"
+      ],
+      "status": "In use",
+      "what_ai_does": "AI agents negotiate with suppliers, help with the accounts and help design the boxes.",
+      "result": "A quote in 12 hours instead of three weeks, Alibaba and the founder say.",
+      "result_said_by": "the company and the AI supplier",
+      "tool": "Claude, Accio and ChatGPT",
+      "news_date": "2026-12-29",
+      "story": "https://steamroll.eu/news/parcel-air-one-woman-eight-ai-agents",
+      "sources": [
+        "https://www.yahoo.com/lifestyle/family-relationships/articles/bots-tots-why-l-moms-110000736.html",
+        "https://parcelair.co/pages/elizabeth-field-digiovanni",
+        "https://smallbusinesscurrents.com/2026/11/16/laid-off-at-4-a-m-entrepreneur-by-lunchtime/",
+        "https://fromthedeskofefd.substack.com/p/i-dont-have-a-team",
+        "https://fromthedeskofefd.substack.com/p/b1-i-am-the-bridge-now",
+        "https://fromthedeskofefd.substack.com/p/b2-more-downs-than-ups",
+        "https://www.fastcompany.com/91645911/affordable-ai-takes-more-than-a-lower-price",
+        "https://mywifequitherjob.com/episode669/"
+      ]
+    },
+    {
+      "company": "Marriott International",
+      "industry": "Hotels",
+      "country": "United States",
+      "sells": [
+        "B2C services"
+      ],
+      "departments": [
+        "Operations & logistics",
+        "Sales & prospecting"
+      ],
+      "status": "In use",
+      "what_ai_does": "AI matches arriving guests with rooms, a job the front desk used to do by hand.",
+      "result": "About 90% of room assignments, Marriott says. No figures on time saved or mistakes.",
+      "result_said_by": "the company",
+      "tool": "Marriott’s own tool, on a platform that runs on Amazon Web Services",
+      "news_date": "2026-12-30",
+      "story": "https://steamroll.eu/news/marriott-ai-assigns-hotel-rooms",
+      "sources": [
+        "https://www.pymnts.com/news/artificial-intelligence/2026/marriott-lets-ai-assign-the-rooms-next-it-wants-to-sell-the-view/",
+        "https://singjupost.com/aws-reinvent-2026-partner-keynote-with-dr-ruba-borno-transcript/",
+        "https://press.aboutamazon.com/aws/2026/12/in-the-skies-and-on-the-road-companies-are-putting-ai-agents-to-work-where-trust-and-accuracy-are-non-negotiable",
+        "https://www.hospitality.today/article/how-marriott-is-using-ai-to-rethink-room-assignments",
+        "https://skift.com/2025/06/04/marriott-is-deploying-a-front-desk-ai-tool-it-took-time-to-get-it-right/",
+        "https://www.businesstravelnews.com/Interviews/Amid-1B-Tech-Revamp-Marriott-Readies-Next-Steps-in-Distribution",
+        "https://www.fool.com/earnings/call-transcripts/2026/11/02/marriott-mar-q3-2026-earnings-call-transcript/"
+      ]
+    },
+    {
+      "company": "TF1",
+      "industry": "Television",
+      "country": "France",
+      "sells": [
+        "B2B services",
+        "B2C services"
+      ],
+      "departments": [
+        "Sales & prospecting",
+        "Marketing & content"
+      ],
+      "status": "In use",
+      "what_ai_does": "AI agents write reports on ad campaigns and help clients find TV shows to sponsor.",
+      "result": "A campaign report takes 5 minutes instead of 5 days, TF1 says. No cost figures or extra sales reported.",
+      "result_said_by": "the company",
+      "tool": "Own AI agents called Autopilot, built on Snowflake",
+      "news_date": "2026-12-27",
+      "story": "https://steamroll.eu/news/tf1-ai-ad-reports-five-minutes",
+      "sources": [
+        "https://www.larevuedudigital.com/tf1-industrialise-ses-agents-ia-afin-de-mieux-repondre-a-ses-annonceurs/",
+        "https://ikxo.fr/le-blog/dans-les-coulisses-de-tf1-avec-laure-monjanel/",
+        "https://www.larevuedudigital.com/premiers-pas-de-lagentification-chez-tf1-publicite-une-avancee-sous-controle/",
+        "https://www.journaldunet.com/adtech/1555955-la-connexion-de-values-media-a-m6-et-france-televisions-en-agent-to-agent-est-live/",
+        "https://www.artefact.com/wp-content/uploads/2025/12/CP_TF1-continue-sa-revolution-avec-Autopilot-Agentic.pdf"
+      ]
+    },
     {
       "company": "Thorpe Farm",
       "industry": "Farming",

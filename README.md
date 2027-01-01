@@ -1,13 +1,13 @@
 # Companies using AI
 
-55 real companies, what AI does there, what came of it and who says so. Every row links to its sources. [steamroll](https://steamroll.eu), a daily news site about AI in business, collects them and adds new ones as they are published.
+58 real companies, what AI does there, what came of it and who says so. Every row links to its sources. [steamroll](https://steamroll.eu), a daily news site about AI in business, collects them and adds new ones as they are published.
 
-- 40 have AI in use, 10 are testing it and 5 have stopped.
-- Only 4 of 55 have a result from an outside source, such as a court or the press. For the rest, it comes from the company itself or from the supplier of the AI.
+- 43 have AI in use, 10 are testing it and 5 have stopped.
+- Only 4 of 58 have a result from an outside source, such as a court or the press. For the rest, it comes from the company itself or from the supplier of the AI.
 
 We choose stories that are worth reading, so these numbers describe our stories, not all companies. See them as charts, in six languages: [AI in business: the numbers](https://steamroll.eu/ai-statistics).
 
-Updated 2026-12-30.
+Updated 2026-12-31.
 
 ## Files
 
@@ -37,6 +37,9 @@ Connect Claude, ChatGPT or another assistant to `https://steamroll.eu/mcp` and a
 
 | Company | Country | Status | What AI does | Result so far |
 |---|---|---|---|---|
+| [Parcel Air](https://steamroll.eu/news/parcel-air-one-woman-eight-ai-agents) | USA | In use | AI agents negotiate with suppliers, help with the accounts and help design the boxes. | A quote in 12 hours instead of three weeks, Alibaba and the founder say. |
+| [Marriott International](https://steamroll.eu/news/marriott-ai-assigns-hotel-rooms) | United States | In use | AI matches arriving guests with rooms, a job the front desk used to do by hand. | About 90% of room assignments, Marriott says. No figures on time saved or mistakes. |
+| [TF1](https://steamroll.eu/news/tf1-ai-ad-reports-five-minutes) | France | In use | AI agents write reports on ad campaigns and help clients find TV shows to sponsor. | A campaign report takes 5 minutes instead of 5 days, TF1 says. No cost figures or extra sales reported. |
 | [Thorpe Farm](https://steamroll.eu/news/farmer-asks-ai-high-power-bill) | Australia | In use | The farmer has AI check a power bill, list stock and show the day’s tasks on his own dashboard. | A$16,000 saved on power bills, the farmer says. The period is not given. |
 | [FedEx](https://steamroll.eu/news/fedex-robots-load-trailers-million-packages) | United States | In use | Robots with two arms work in the trailers of a large hub, and AI chooses a place for each package. | Nearly 1 million packages since October, FedEx says. No figures on cost, time saved or mistakes. |
 | [Pita Bros](https://steamroll.eu/news/pita-bros-ai-builds-restaurant-software) | Poland | In use | The co-owner uses AI to write the company’s own software for orders, shifts, pay and invoices. | 51 tools, the co-owner says. No cost or savings reported. |
@@ -99,13 +102,13 @@ One company can be in several departments.
 
 | Department | Companies |
 |---|---|
-| Operations & logistics | 27 |
-| Sales & prospecting | 13 |
+| Operations & logistics | 29 |
+| Sales & prospecting | 15 |
+| Finance & accounting | 12 |
 | Customer care | 11 |
-| Finance & accounting | 11 |
 | HR & recruiting | 8 |
 | Legal & compliance | 8 |
-| Marketing & content | 5 |
+| Marketing & content | 7 |
 
 ## Use it
 

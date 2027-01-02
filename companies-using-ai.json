@@ -4,15 +4,100 @@
   "source": "https://steamroll.eu/ai-statistics",
   "licence": "https://creativecommons.org/licenses/by/4.0/",
   "credit": "steamroll, https://steamroll.eu",
-  "updated": "2026-12-31T19:19:00Z",
+  "updated": "2027-01-01T19:20:00Z",
   "totals": {
-    "companies": 58,
-    "in_use": 43,
+    "companies": 61,
+    "in_use": 46,
     "test": 10,
     "stopped": 5,
     "result_from_outside_source": 4
   },
   "companies": [
+    {
+      "company": "Future",
+      "industry": "Publishing",
+      "country": "United Kingdom",
+      "sells": [
+        "B2B services",
+        "B2C products"
+      ],
+      "departments": [
+        "Marketing & content",
+        "Sales & prospecting"
+      ],
+      "status": "In use",
+      "what_ai_does": "Sells brands sponsored articles and posts that are meant to get them mentioned in AI answers.",
+      "result": "£11m of income in the year to September 2026, Future says. About half of the clients renew. No proof so far that the brands sold more.",
+      "result_said_by": "the company",
+      "tool": "Own package called Future Optic",
+      "news_date": "2026-12-30",
+      "story": "https://steamroll.eu/news/future-sells-brands-place-in-ai-answers",
+      "sources": [
+        "https://futureplc.com/wp-content/uploads/2026/12/FINAL-Future-plc-2026-FULL-YEAR-RESULTS-MASTER.docx.pdf",
+        "https://futureplc.com/wp-content/uploads/2026/12/FINAL-FY-2026-results.pdf",
+        "https://tomorrowspublisher.today/news/future-optic-ai-visibility-advertising-manual-2026-12-28-future-optic/",
+        "https://complexdiscovery.com/publishers-sell-advertisers-visibility-in-ai-answers-but-the-label-can-stay-behind/",
+        "https://pressgazette.co.uk/marketing/future-leveragess-high-visibility-on-chatgpt-by-offering-geo-as-a-service/",
+        "https://digiday.com/media/future-starts-to-sharpen-its-ai-search-visibility-playbook/",
+        "https://digiday.com/media/media-briefing-publishers-are-turning-geo-from-an-experiment-into-a-business/",
+        "https://developers.google.com/search/docs/essentials/spam-policies"
+      ]
+    },
+    {
+      "company": "CarEdge",
+      "industry": "Car buying",
+      "country": "United States",
+      "sells": [
+        "B2C services"
+      ],
+      "departments": [
+        "Sales & prospecting",
+        "Customer care"
+      ],
+      "status": "In use",
+      "what_ai_does": "An AI agent emails and texts car dealers for the buyer, asks for the full price in writing and haggles.",
+      "result": "$102.9 million saved, CarEdge says, measured between quotes and not on completed purchases.",
+      "result_said_by": "the company",
+      "tool": "CarEdge’s own agent, built on existing language models",
+      "news_date": "2026-12-30",
+      "story": "https://steamroll.eu/news/ai-agents-haggle-with-car-dealers",
+      "sources": [
+        "https://www.pymnts.com/news/artificial-intelligence/2026/car-dealers-learn-ai-agents-drive-hard-bargains/",
+        "https://whyevolutionistrue.com/2026/12/31/thursday-hili-dialogue-616/",
+        "https://www.tomshardware.com/tech-industry/artificial-intelligence/auto-dealers-face-relentless-ai-negotiators-cutting-potential-upsells-and-revenue-would-be-customers-use-ai-agents-to-get-the-best-out-the-door-price",
+        "https://startupfortune.com/ai-agents-are-now-haggling-with-car-dealers-for-buyers-under-made-up-names/",
+        "https://anchoragegazette.com/article/ai-agents-start-talking-to-dealerships-for-buyers/",
+        "https://www.unite.ai/caredge-reports-buyer-savings-from-ai-led-dealer-negotiations/",
+        "https://fortune.com/2025/09/10/this-30-year-old-ceo-says-his-ai-negotiator-can-successfully-haggle-down-the-price-of-a-car-by-thousands-of-dollars/"
+      ]
+    },
+    {
+      "company": "Smolo",
+      "industry": "Waste management",
+      "country": "Czechia",
+      "sells": [
+        "B2B services",
+        "B2C services"
+      ],
+      "departments": [
+        "Operations & logistics"
+      ],
+      "status": "In use",
+      "what_ai_does": "A robot with two grippers recognises material on the sorting belt and picks out what people and machines missed.",
+      "result": "Replaces four workers, according to CNN Prima News. More than 90% right, Smolo says. No figures on money saved.",
+      "result_said_by": "the company",
+      "tool": "SpeedWolf Twin robot, sorting technology supplied by VÚMZ SK",
+      "news_date": "2026-12-30",
+      "story": "https://steamroll.eu/news/smolo-ai-robot-sorts-waste",
+      "sources": [
+        "https://cnn.iprima.cz/v-trinci-tridi-odpad-ai-robot-rychly-vlk-nahradi-ctyri-pracovniky-a-rychle-se-uci-530792",
+        "https://www.smolo.cz/umela-inteligence-zacina-tridit-odpad-v-trinci/",
+        "https://ehutnik.cz/zpravy/s-tridenim-odpadu-pomaha-robot",
+        "https://www.odpady-portal.sk/Dokument/110648/vumz-sk-robot-triedenie-odpadu-trinec",
+        "https://www.newstream.cz/zpravy-z-firem/odpad-roztridi-opticke-senzory-v-trinci-vznikla-linka-pro-20-tisic-tun-obalu-rocne",
+        "https://energozrouti.cz/clanek/%20v-cesku-nasazuji-roboty-na-trideni-odpadu"
+      ]
+    },
     {
       "company": "Parcel Air",
       "industry": "Travel boxes for children",

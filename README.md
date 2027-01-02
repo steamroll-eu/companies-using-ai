@@ -1,13 +1,13 @@
 # Companies using AI
 
-58 real companies, what AI does there, what came of it and who says so. Every row links to its sources. [steamroll](https://steamroll.eu), a daily news site about AI in business, collects them and adds new ones as they are published.
+61 real companies, what AI does there, what came of it and who says so. Every row links to its sources. [steamroll](https://steamroll.eu), a daily news site about AI in business, collects them and adds new ones as they are published.
 
-- 43 have AI in use, 10 are testing it and 5 have stopped.
-- Only 4 of 58 have a result from an outside source, such as a court or the press. For the rest, it comes from the company itself or from the supplier of the AI.
+- 46 have AI in use, 10 are testing it and 5 have stopped.
+- Only 4 of 61 have a result from an outside source, such as a court or the press. For the rest, it comes from the company itself or from the supplier of the AI.
 
 We choose stories that are worth reading, so these numbers describe our stories, not all companies. See them as charts, in six languages: [AI in business: the numbers](https://steamroll.eu/ai-statistics).
 
-Updated 2026-12-31.
+Updated 2027-01-01.
 
 ## Files
 
@@ -37,6 +37,9 @@ Connect Claude, ChatGPT or another assistant to `https://steamroll.eu/mcp` and a
 
 | Company | Country | Status | What AI does | Result so far |
 |---|---|---|---|---|
+| [Future](https://steamroll.eu/news/future-sells-brands-place-in-ai-answers) | United Kingdom | In use | Sells brands sponsored articles and posts that are meant to get them mentioned in AI answers. | £11m of income in the year to September 2026, Future says. About half of the clients renew. No proof so far that the brands sold more. |
+| [CarEdge](https://steamroll.eu/news/ai-agents-haggle-with-car-dealers) | United States | In use | An AI agent emails and texts car dealers for the buyer, asks for the full price in writing and haggles. | $102.9 million saved, CarEdge says, measured between quotes and not on completed purchases. |
+| [Smolo](https://steamroll.eu/news/smolo-ai-robot-sorts-waste) | Czechia | In use | A robot with two grippers recognises material on the sorting belt and picks out what people and machines missed. | Replaces four workers, according to CNN Prima News. More than 90% right, Smolo says. No figures on money saved. |
 | [Parcel Air](https://steamroll.eu/news/parcel-air-one-woman-eight-ai-agents) | USA | In use | AI agents negotiate with suppliers, help with the accounts and help design the boxes. | A quote in 12 hours instead of three weeks, Alibaba and the founder say. |
 | [Marriott International](https://steamroll.eu/news/marriott-ai-assigns-hotel-rooms) | United States | In use | AI matches arriving guests with rooms, a job the front desk used to do by hand. | About 90% of room assignments, Marriott says. No figures on time saved or mistakes. |
 | [TF1](https://steamroll.eu/news/tf1-ai-ad-reports-five-minutes) | France | In use | AI agents write reports on ad campaigns and help clients find TV shows to sponsor. | A campaign report takes 5 minutes instead of 5 days, TF1 says. No cost figures or extra sales reported. |
@@ -102,13 +105,13 @@ One company can be in several departments.
 
 | Department | Companies |
 |---|---|
-| Operations & logistics | 29 |
-| Sales & prospecting | 15 |
+| Operations & logistics | 30 |
+| Sales & prospecting | 17 |
+| Customer care | 12 |
 | Finance & accounting | 12 |
-| Customer care | 11 |
 | HR & recruiting | 8 |
 | Legal & compliance | 8 |
-| Marketing & content | 7 |
+| Marketing & content | 8 |
 
 ## Use it
 
